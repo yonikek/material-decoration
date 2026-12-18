@@ -152,7 +152,7 @@ void ExceptionList::writeConfig(KSharedConfig::Ptr config)
         group.writeEntry("HideShadow", exception->hideShadow());
     }
 
-    config->sync();
+    config->syncNow();
 }
 
 } // namespace OxygenLim

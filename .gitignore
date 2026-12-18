@@ -27,6 +27,7 @@
 # CMake
 # =========================
 
+result/
 build/
 build-*/
 build_*/

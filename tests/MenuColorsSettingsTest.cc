@@ -59,7 +59,7 @@ private slots:
         QVERIFY(directory.isValid());
         auto config = KSharedConfig::openConfig(directory.filePath(QStringLiteral("exceptionsrc")), KConfig::SimpleConfig);
         config->group(QStringLiteral("Windeco Exception 0")).writeEntry("ExceptionPattern", "test-window");
-        config->sync();
+        config->syncNow();
         Material::ExceptionList loaded;
         loaded.readConfig(config);
         QCOMPARE(loaded.exceptions().size(), 1);
